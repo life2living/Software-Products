@@ -1,0 +1,6 @@
+{
+  "scripts": {
+    "start": "python -m http.server 4173 --bind 127.0.0.1",
+    "deploy": "npx wrangler@latest pages deploy . --project-name lee-li-personal-website --branch main"
+  }
+}
